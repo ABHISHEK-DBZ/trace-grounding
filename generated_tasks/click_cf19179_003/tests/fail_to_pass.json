@@ -1,0 +1,6 @@
+[
+  "/tests/test_outputs.py::test_invoke_custom_type_coercion",
+  "/tests/test_outputs.py::test_invoke_type_coercion_failure",
+  "/tests/test_outputs.py::test_invoke_explicit_kwargs_processed_through_type_cast",
+  "/tests/test_outputs.py::test_invoke_mixed_explicit_and_default_parameters"
+]

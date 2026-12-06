@@ -1,0 +1,1809 @@
+{
+  "run_id": "run_20261206_114702_dce3b3",
+  "status": "PASS",
+  "repo_name": "click",
+  "repo_url": "https://github.com/pallets/click.git",
+  "commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+  "base_image": "click-base:cf19179",
+  "generator_model": "gemini-2.5-flash",
+  "prompt_version": "v1.0.0",
+  "schema_version": "v1.0.0",
+  "baseline": {
+    "repo_name": "click",
+    "commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "image_tag": "click-base:cf19179",
+    "returncode": 0,
+    "passed": 2434,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 24,
+    "xfailed": 1,
+    "xpassed": 0,
+    "duration_sec": 9.64,
+    "failing_nodeids": [],
+    "recorded_at": "2026-12-06T11:47:02.763722+00:00",
+    "log_path": "logs/baseline_click_cf19179.log"
+  },
+  "funnel": {
+    "generated": 54,
+    "audited": 49,
+    "novel": 49,
+    "gate_1_nop": 42,
+    "gate_2_oracle": 7,
+    "gate_3_regression": 7,
+    "gate_4_stability": 7,
+    "gate_5_mutation": 5,
+    "gate_6_frontier_checked": 0,
+    "passed": 5
+  },
+  "tasks": [
+    {
+      "task_id": "click_cf19179_001",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_001_g1_nop",
+        "status": "FAIL",
+        "reward": 0.25,
+        "returncode": 0,
+        "detail": "reward=0.25"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_002",
+      "overall_status": "PASS",
+      "failed_gate": null,
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_002_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_002_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_002_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_002_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_002_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "PASS",
+        "total_mutants": 8,
+        "killed_mutants": 8,
+        "kill_rate": 1.0,
+        "threshold": 0.8,
+        "detail": "Killed 8/8 mutants (100%, threshold 80%)"
+      },
+      "gate_6_frontier": {
+        "status": "NOT_RUN",
+        "agent": "terminus-2",
+        "model": null,
+        "k": 3,
+        "solve_rate": null,
+        "min_rate": 0.0,
+        "max_rate": 0.7,
+        "detail": "Skipped via --skip-frontier"
+      }
+    },
+    {
+      "task_id": "click_cf19179_003",
+      "overall_status": "PASS",
+      "failed_gate": null,
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_003_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_003_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_003_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_003_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_003_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "PASS",
+        "total_mutants": 8,
+        "killed_mutants": 8,
+        "kill_rate": 1.0,
+        "threshold": 0.8,
+        "detail": "Killed 8/8 mutants (100%, threshold 80%)"
+      },
+      "gate_6_frontier": {
+        "status": "NOT_RUN",
+        "agent": "terminus-2",
+        "model": null,
+        "k": 3,
+        "solve_rate": null,
+        "min_rate": 0.0,
+        "max_rate": 0.7,
+        "detail": "Skipped via --skip-frontier"
+      }
+    },
+    {
+      "task_id": "click_cf19179_004",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_004_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_004_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_005",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_005_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_005_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_006",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_006_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_006_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_007",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_007_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_007_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_008",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_008_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_008_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_010",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_010_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_010_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_011",
+      "overall_status": "PASS",
+      "failed_gate": null,
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_011_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_011_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_011_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_011_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_011_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "PASS",
+        "total_mutants": 8,
+        "killed_mutants": 8,
+        "kill_rate": 1.0,
+        "threshold": 0.8,
+        "detail": "Killed 8/8 mutants (100%, threshold 80%)"
+      },
+      "gate_6_frontier": {
+        "status": "NOT_RUN",
+        "agent": "terminus-2",
+        "model": null,
+        "k": 3,
+        "solve_rate": null,
+        "min_rate": 0.0,
+        "max_rate": 0.7,
+        "detail": "Skipped via --skip-frontier"
+      }
+    },
+    {
+      "task_id": "click_cf19179_012",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_012_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_012_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_013",
+      "overall_status": "PASS",
+      "failed_gate": null,
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_013_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_013_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_013_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_013_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_013_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "PASS",
+        "total_mutants": 8,
+        "killed_mutants": 8,
+        "kill_rate": 1.0,
+        "threshold": 0.8,
+        "detail": "Killed 8/8 mutants (100%, threshold 80%)"
+      },
+      "gate_6_frontier": {
+        "status": "NOT_RUN",
+        "agent": "terminus-2",
+        "model": null,
+        "k": 3,
+        "solve_rate": null,
+        "min_rate": 0.0,
+        "max_rate": 0.7,
+        "detail": "Skipped via --skip-frontier"
+      }
+    },
+    {
+      "task_id": "click_cf19179_014",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_014_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_014_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_015",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_015_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_015_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.5,
+        "returncode": 0,
+        "detail": "reward=0.5"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_016",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_016_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_016_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_017",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_017_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_017_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_018",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_018_g1_nop",
+        "status": "FAIL",
+        "reward": 0.3333,
+        "returncode": 0,
+        "detail": "reward=0.3333"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_019",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_019_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_019_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_020",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_020_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_020_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_021",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_021_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_021_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_022",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_022_g1_nop",
+        "status": "FAIL",
+        "reward": 0.3333,
+        "returncode": 0,
+        "detail": "reward=0.3333"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_023",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_023_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_023_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_024",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_5_mutation",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_024_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_024_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_024_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_024_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_024_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "FAIL",
+        "total_mutants": 8,
+        "killed_mutants": 1,
+        "kill_rate": 0.125,
+        "threshold": 0.8,
+        "detail": "Killed 1/8 mutants (12%, threshold 80%)"
+      },
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_025",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_025_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_025_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_026",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_026_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_026_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_027",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_027_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_027_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_028",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_028_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_028_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_029",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_029_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_029_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_030",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_030_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_030_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.5,
+        "returncode": 0,
+        "detail": "reward=0.5"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_031",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_031_g1_nop",
+        "status": "FAIL",
+        "reward": 0.5,
+        "returncode": 0,
+        "detail": "reward=0.5"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_032",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_032_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_032_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_033",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_033_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_033_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_034",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_034_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_034_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.5,
+        "returncode": 0,
+        "detail": "reward=0.5"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_035",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_035_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_035_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_036",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_036_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_036_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_038",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_038_g1_nop",
+        "status": "FAIL",
+        "reward": 0.3333,
+        "returncode": 0,
+        "detail": "reward=0.3333"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_039",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_039_g1_nop",
+        "status": "FAIL",
+        "reward": 0.3333,
+        "returncode": 0,
+        "detail": "reward=0.3333"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_040",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_040_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_040_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_041",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_041_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_041_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.3333,
+        "returncode": 0,
+        "detail": "reward=0.3333"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_043",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_5_mutation",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_043_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_043_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_043_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_043_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_043_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "FAIL",
+        "total_mutants": 8,
+        "killed_mutants": 4,
+        "kill_rate": 0.5,
+        "threshold": 0.8,
+        "detail": "Killed 4/8 mutants (50%, threshold 80%)"
+      },
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_044",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_1_nop",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_044_g1_nop",
+        "status": "FAIL",
+        "reward": 0.3333,
+        "returncode": 0,
+        "detail": "reward=0.3333"
+      },
+      "gate_2_oracle": null,
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_045",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_045_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_045_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_046",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_046_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_046_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_047",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_047_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_047_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_048",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_048_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_048_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_051",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_051_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_051_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_052",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_052_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_052_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_053",
+      "overall_status": "FAIL",
+      "failed_gate": "gate_2_oracle",
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_053_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_053_g2_oracle",
+        "status": "FAIL",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_3_regression": null,
+      "gate_4_stability": null,
+      "gate_5_mutation": null,
+      "gate_6_frontier": null
+    },
+    {
+      "task_id": "click_cf19179_054",
+      "overall_status": "PASS",
+      "failed_gate": null,
+      "gate_1_nop": {
+        "agent": "nop",
+        "trial_name": "click_cf19179_054_g1_nop",
+        "status": "PASS",
+        "reward": 0.0,
+        "returncode": 0,
+        "detail": "reward=0.0"
+      },
+      "gate_2_oracle": {
+        "agent": "oracle",
+        "trial_name": "click_cf19179_054_g2_oracle",
+        "status": "PASS",
+        "reward": 1.0,
+        "returncode": 0,
+        "detail": "reward=1.0"
+      },
+      "gate_3_regression": {
+        "status": "PASS",
+        "passed": 2434,
+        "failed": 0,
+        "errors": 0,
+        "new_failures": [],
+        "detail": "Zero new regressions"
+      },
+      "gate_4_stability": {
+        "status": "PASS",
+        "runs": 3,
+        "passes": 3,
+        "trials": [
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_054_stab_1",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_054_stab_2",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          },
+          {
+            "agent": "oracle",
+            "trial_name": "click_cf19179_054_stab_3",
+            "status": "PASS",
+            "reward": 1.0,
+            "returncode": 0,
+            "detail": "reward=1.0"
+          }
+        ],
+        "detail": "3/3 oracle stability passes"
+      },
+      "gate_5_mutation": {
+        "status": "PASS",
+        "total_mutants": 8,
+        "killed_mutants": 8,
+        "kill_rate": 1.0,
+        "threshold": 0.8,
+        "detail": "Killed 8/8 mutants (100%, threshold 80%)"
+      },
+      "gate_6_frontier": {
+        "status": "NOT_RUN",
+        "agent": "terminus-2",
+        "model": null,
+        "k": 3,
+        "solve_rate": null,
+        "min_rate": 0.0,
+        "max_rate": 0.7,
+        "detail": "Skipped via --skip-frontier"
+      }
+    }
+  ],
+  "discrimination": {
+    "task_ids": [
+      "click_cf19179_002",
+      "click_cf19179_003",
+      "click_cf19179_011",
+      "click_cf19179_013",
+      "click_cf19179_054"
+    ],
+    "matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "cells": [
+      {
+        "solution_task_id": "click_cf19179_002",
+        "verifier_task_id": "click_cf19179_002",
+        "passed": 1,
+        "classification": "DIAGONAL_PASS",
+        "explanation": "Reference solution passes its own verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_002",
+        "verifier_task_id": "click_cf19179_003",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_002 solution does not satisfy click_cf19179_003 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_002",
+        "verifier_task_id": "click_cf19179_011",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_002 solution does not satisfy click_cf19179_011 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_002",
+        "verifier_task_id": "click_cf19179_013",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_002 solution does not satisfy click_cf19179_013 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_002",
+        "verifier_task_id": "click_cf19179_054",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_002 solution does not satisfy click_cf19179_054 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_003",
+        "verifier_task_id": "click_cf19179_002",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_003 solution does not satisfy click_cf19179_002 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_003",
+        "verifier_task_id": "click_cf19179_003",
+        "passed": 1,
+        "classification": "DIAGONAL_PASS",
+        "explanation": "Reference solution passes its own verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_003",
+        "verifier_task_id": "click_cf19179_011",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_003 solution does not satisfy click_cf19179_011 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_003",
+        "verifier_task_id": "click_cf19179_013",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_003 solution does not satisfy click_cf19179_013 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_003",
+        "verifier_task_id": "click_cf19179_054",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_003 solution does not satisfy click_cf19179_054 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_011",
+        "verifier_task_id": "click_cf19179_002",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_011 solution does not satisfy click_cf19179_002 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_011",
+        "verifier_task_id": "click_cf19179_003",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_011 solution does not satisfy click_cf19179_003 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_011",
+        "verifier_task_id": "click_cf19179_011",
+        "passed": 1,
+        "classification": "DIAGONAL_PASS",
+        "explanation": "Reference solution passes its own verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_011",
+        "verifier_task_id": "click_cf19179_013",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_011 solution does not satisfy click_cf19179_013 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_011",
+        "verifier_task_id": "click_cf19179_054",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_011 solution does not satisfy click_cf19179_054 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_013",
+        "verifier_task_id": "click_cf19179_002",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_013 solution does not satisfy click_cf19179_002 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_013",
+        "verifier_task_id": "click_cf19179_003",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_013 solution does not satisfy click_cf19179_003 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_013",
+        "verifier_task_id": "click_cf19179_011",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_013 solution does not satisfy click_cf19179_011 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_013",
+        "verifier_task_id": "click_cf19179_013",
+        "passed": 1,
+        "classification": "DIAGONAL_PASS",
+        "explanation": "Reference solution passes its own verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_013",
+        "verifier_task_id": "click_cf19179_054",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_013 solution does not satisfy click_cf19179_054 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_054",
+        "verifier_task_id": "click_cf19179_002",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_054 solution does not satisfy click_cf19179_002 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_054",
+        "verifier_task_id": "click_cf19179_003",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_054 solution does not satisfy click_cf19179_003 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_054",
+        "verifier_task_id": "click_cf19179_011",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_054 solution does not satisfy click_cf19179_011 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_054",
+        "verifier_task_id": "click_cf19179_013",
+        "passed": 0,
+        "classification": "INDEPENDENT",
+        "explanation": "click_cf19179_054 solution does not satisfy click_cf19179_013 verifier"
+      },
+      {
+        "solution_task_id": "click_cf19179_054",
+        "verifier_task_id": "click_cf19179_054",
+        "passed": 1,
+        "classification": "DIAGONAL_PASS",
+        "explanation": "Reference solution passes its own verifier"
+      }
+    ],
+    "diagonal_pass_rate": 1.0,
+    "off_diagonal_independence_rate": 1.0
+  },
+  "notes": [
+    "click_cf19179_009 failed Test Auditor: [\"SyntaxError in test_outputs.py: unmatched ')' (<unknown>, line 4)\"]",
+    "click_cf19179_037 failed Test Auditor: ['SyntaxError in test_outputs.py: invalid syntax (<unknown>, line 4)']",
+    "click_cf19179_042 failed Test Auditor: [\"SyntaxError in test_outputs.py: unmatched ')' (<unknown>, line 4)\"]",
+    "click_cf19179_049 failed Test Auditor: ['SyntaxError in test_outputs.py: invalid syntax (<unknown>, line 5)']",
+    "click_cf19179_050 failed Test Auditor: ['SyntaxError in test_outputs.py: invalid syntax (<unknown>, line 5)']"
+  ]
+}

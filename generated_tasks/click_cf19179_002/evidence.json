@@ -1,0 +1,62 @@
+{
+  "task_id": "click_cf19179_002",
+  "provenance": {
+    "repo_name": "click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "generator_model": "gemini-2.5-flash",
+    "prompt_version": "v1.0.0",
+    "schema_version": "v1.0.0",
+    "seed": 44,
+    "created_at": "2026-12-06T11:48:37.816866+00:00"
+  },
+  "seam": {
+    "file_path": "src/click/types.py",
+    "function_name": "convert",
+    "qualname": "Path.convert",
+    "line_number": 1161,
+    "end_line": 1233,
+    "call_count": 2884,
+    "fan_out": 9,
+    "fan_in": 0,
+    "static_fan_out": 12,
+    "static_fan_in": 1,
+    "file_coverage_pct": 100.0,
+    "callees": [
+      "src/click/_compat.py::open_stream",
+      "src/click/core.py::call_on_close",
+      "src/click/types.py::coerce_path_result",
+      "src/click/types.py::fail",
+      "src/click/types.py::get_invalid_choice_message",
+      "src/click/types.py::normalize_choice",
+      "src/click/types.py::resolve_lazy_flag",
+      "src/click/types.py::str_to_bool",
+      "src/click/utils.py::format_filename"
+    ],
+    "composite_score": 50.9346,
+    "evidence_summary": "Executed 2884x during test suite; runtime fan_out=9, fan_in=0, static_fan_out=12, file_cov=100.0%."
+  },
+  "archetype": "context_propagation_lifecycle",
+  "target_file": "src/click/types.py",
+  "contract_hash": "ae857369587505d3acd86572b0c3a3d42a194a38faab4cf8a620df43eefa90e6",
+  "audit": {
+    "passed": true,
+    "violations": [],
+    "checked_patterns": [
+      "Uses inspect.getsource to read implementation source",
+      "Uses ast.parse to inspect source code instead of behavioral execution",
+      "Reads /app source file directly with open()",
+      "Reads /app source file directly with Path()",
+      "Invokes grep on source files",
+      "valid_python_syntax",
+      "has_test_functions",
+      "non_trivial_assertions"
+    ]
+  },
+  "novelty": {
+    "is_novel": true,
+    "max_similarity": 0.1074,
+    "matched_task_id": "click_cf19179_001",
+    "reason": "Novel task contract"
+  }
+}

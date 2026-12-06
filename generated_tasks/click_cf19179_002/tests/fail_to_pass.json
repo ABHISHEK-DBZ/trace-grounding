@@ -1,0 +1,5 @@
+[
+  "/tests/test_outputs.py::test_path_validator_receives_context_and_param",
+  "/tests/test_outputs.py::test_path_validator_can_modify_value",
+  "/tests/test_outputs.py::test_path_validator_can_raise_bad_parameter"
+]

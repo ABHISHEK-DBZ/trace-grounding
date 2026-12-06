@@ -1,0 +1,61 @@
+{
+  "task_id": "click_cf19179_003",
+  "provenance": {
+    "repo_name": "click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "generator_model": "gemini-2.5-flash",
+    "prompt_version": "v1.0.0",
+    "schema_version": "v1.0.0",
+    "seed": 45,
+    "created_at": "2026-12-06T11:53:54.405486+00:00"
+  },
+  "seam": {
+    "file_path": "src/click/core.py",
+    "function_name": "invoke",
+    "qualname": "Context.invoke",
+    "line_number": 854,
+    "end_line": 856,
+    "call_count": 2307,
+    "fan_out": 8,
+    "fan_in": 3,
+    "static_fan_out": 9,
+    "static_fan_in": 6,
+    "file_coverage_pct": 97.1,
+    "callees": [
+      "src/click/core.py::fail",
+      "src/click/core.py::get_default",
+      "src/click/core.py::make_context",
+      "src/click/core.py::resolve_command",
+      "src/click/core.py::type_cast_value",
+      "src/click/decorators.py::new_func",
+      "src/click/termui.py::style",
+      "src/click/utils.py::echo"
+    ],
+    "composite_score": 50.4303,
+    "evidence_summary": "Executed 2307x during test suite; runtime fan_out=8, fan_in=3, static_fan_out=9, file_cov=97.1%."
+  },
+  "archetype": "custom_parameter_type_coercion",
+  "target_file": "src/click/core.py",
+  "contract_hash": "728004d4bc08f94c80daf5786d03f8a24039073d36342723580b4564b65aab12",
+  "audit": {
+    "passed": true,
+    "violations": [],
+    "checked_patterns": [
+      "Uses inspect.getsource to read implementation source",
+      "Uses ast.parse to inspect source code instead of behavioral execution",
+      "Reads /app source file directly with open()",
+      "Reads /app source file directly with Path()",
+      "Invokes grep on source files",
+      "valid_python_syntax",
+      "has_test_functions",
+      "non_trivial_assertions"
+    ]
+  },
+  "novelty": {
+    "is_novel": true,
+    "max_similarity": 0.1586,
+    "matched_task_id": "click_cf19179_002",
+    "reason": "Novel task contract"
+  }
+}

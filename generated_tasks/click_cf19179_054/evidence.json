@@ -1,0 +1,56 @@
+{
+  "task_id": "click_cf19179_054",
+  "provenance": {
+    "repo_name": "click",
+    "repo_url": "https://github.com/pallets/click.git",
+    "commit_sha": "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1",
+    "generator_model": "gemini-2.5-flash",
+    "prompt_version": "v1.0.0",
+    "schema_version": "v1.0.0",
+    "seed": 96,
+    "created_at": "2026-12-06T13:58:30.148531+00:00"
+  },
+  "seam": {
+    "file_path": "src/click/formatting.py",
+    "function_name": "write_usage",
+    "qualname": "HelpFormatter.write_usage",
+    "line_number": 158,
+    "end_line": 202,
+    "call_count": 316,
+    "fan_out": 3,
+    "fan_in": 1,
+    "static_fan_out": 7,
+    "static_fan_in": 1,
+    "file_coverage_pct": 100.0,
+    "callees": [
+      "src/click/_compat.py::term_len",
+      "src/click/formatting.py::wrap_text",
+      "src/click/formatting.py::write"
+    ],
+    "composite_score": 27.5178,
+    "evidence_summary": "Executed 316x during test suite; runtime fan_out=3, fan_in=1, static_fan_out=7, file_cov=100.0%."
+  },
+  "archetype": "context_propagation_lifecycle",
+  "target_file": "src/click/formatting.py",
+  "contract_hash": "05ccb8eabde04003e278a6e27de32bfbfb86e51e47fa5f8c534e6a538e318563",
+  "audit": {
+    "passed": true,
+    "violations": [],
+    "checked_patterns": [
+      "Uses inspect.getsource to read implementation source",
+      "Uses ast.parse to inspect source code instead of behavioral execution",
+      "Reads /app source file directly with open()",
+      "Reads /app source file directly with Path()",
+      "Invokes grep on source files",
+      "valid_python_syntax",
+      "has_test_functions",
+      "non_trivial_assertions"
+    ]
+  },
+  "novelty": {
+    "is_novel": true,
+    "max_similarity": 0.1026,
+    "matched_task_id": "click_cf19179_046",
+    "reason": "Novel task contract"
+  }
+}

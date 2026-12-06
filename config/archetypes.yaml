@@ -1,0 +1,28 @@
+archetypes:
+  - id: cli_option_validation
+    name: CLI Option & Flag Validation
+    description: >
+      Introduce or extend validation rules, mutual exclusivity, value constraints,
+      or conditional defaults on CLI options and parameters.
+    preferred_modules: ["core.py", "decorators.py", "parser.py", "params"]
+
+  - id: context_propagation_lifecycle
+    name: Context Propagation & Lifecycle Hooks
+    description: >
+      Extend Context inheritance, resource cleanup, callback invocation order,
+      or state propagation across nested command invocations.
+    preferred_modules: ["core.py", "globals.py", "context"]
+
+  - id: custom_parameter_type_coercion
+    name: Custom Parameter Type Coercion
+    description: >
+      Add or refine ParamType conversion, normalization, shell completion hints,
+      or structured error reporting on invalid input values.
+    preferred_modules: ["types.py", "core.py", "convert"]
+
+  - id: exception_exit_code_semantics
+    name: Exception & Exit Code Semantics
+    description: >
+      Define or refine structured exception formatting, exit codes, error
+      messages, or abort/usage error propagation across commands.
+    preferred_modules: ["exceptions.py", "core.py", "utils.py"]

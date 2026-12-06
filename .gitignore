@@ -1,0 +1,54 @@
+# Secrets & Credentials
+.env
+*.env.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Virtual Environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Caches & Build Artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+build/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+logs/
+trials/
+jobs/
+*.log
+temporary/
+tmp/
+
+# Target Repo Clones (reconstructed from pinned SHA)
+target_repos/
+
+# Publish only the 5 validated tasks
+generated_tasks/*
+!generated_tasks/click_cf19179_002/
+!generated_tasks/click_cf19179_003/
+!generated_tasks/click_cf19179_011/
+!generated_tasks/click_cf19179_013/
+!generated_tasks/click_cf19179_054/
+
+# Publish only curated baseline & seam evidence
+artifacts/*
+!artifacts/baseline_click_cf19179.json
+!artifacts/seams_click_cf19179.json
